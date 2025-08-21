@@ -1,0 +1,12 @@
+
+---
+
+#### 2. `notes.txt`
+```text
+DevOps Practice Notes
+---------------------
+Day 1: Learned basic Linux commands
+Day 2: Practiced Bash scripting
+Day 3: Installed Git and cloned a repository
+Day 4: Tested Docker with a sample app
+Day 5: Set up a CI/CD pipeline for fast and quick deployment
